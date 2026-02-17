@@ -68,7 +68,7 @@ If it can break in production — I assume it will.
 
 ## 📈 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
+![Stats](https://github-readme-stats.vercel.app/api?username=lengway&show_icons=true&theme=dark)
 
 ---
 
