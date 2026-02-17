@@ -74,8 +74,8 @@ If it can break in production — I assume it will.
 
 ## 📫 Contact
 
-Telegram: @yourusername  
-LinkedIn: your-link  
+Telegram: @lengway  
+LinkedIn: will be there tomorrow  
 
 ---
 
